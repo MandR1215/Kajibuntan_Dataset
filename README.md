@@ -85,13 +85,13 @@ Each demographic category (combination of parental status, gender, and age range
 |----|-----------------|----|-----------------|----|-----------------|
 | 1 | Plan meals | 12 | Cook lunch | 23 | Flatten and dispose of cardboard boxes |
 | 2 | Buy groceries | 13 | Refill or replace detergent and fabric softener | 24 | Clean the bathtub |
-| 3 | Restock condiments and oil | 14 | Clean the washing machine drum | 25 | Remove clogged hairs in the bathroom drain |
+| 3 | Restock condiments and oil | 14 | Clean the washing machine drum | 25 | Remove hair clogged in the bathroom drain |
 | 4 | Wipe the table | 15 | Clean the washing machine filter | 26 | Clean the toilet |
 | 5 | Clean up after meals | 16 | Wash and change bedding | 27 | Set up new garbage bags |
 | 6 | Clean the sink drain | 17 | Hang out the laundry | 28 | Wash dishes |
 | 7 | Refill dish-washing detergent | 18 | Bring in the laundry | 29 | Dry dishes |
-| 8 | Wash the cutting board | 19 | Fold the laundry | 30 | Put away dishes |
-| 9 | Wash dishcloths | 20 | Iron clothes | 31 | Take care of pets |
+| 8 | Disinfect and bleach the cutting board | 19 | Fold the laundry | 30 | Put away dishes |
+| 9 |  Disinfect and bleach dishcloths | 20 | Iron clothes | 31 | Take care of pets |
 | 10 | Organize the refrigerator | 21 | Collect and sort garbage | 32 | Collect mail |
 | 11 | Cook dinner | 22 | Take out the trash | 33 | Water plants |
 
